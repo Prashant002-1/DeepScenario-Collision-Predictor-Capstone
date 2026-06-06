@@ -1,0 +1,10 @@
+jupyterlab
+ipykernel
+pandas
+numpy
+scikit-learn
+xgboost==3.2.0
+imbalanced-learn==0.14.1
+matplotlib
+seaborn
+scipy
